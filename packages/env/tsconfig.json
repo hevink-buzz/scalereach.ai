@@ -1,0 +1,3 @@
+{
+  "extends": "@scalereach/config/tsconfig.base.json"
+}
