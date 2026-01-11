@@ -24,24 +24,24 @@ export const auth = betterAuth({
       httpOnly: true,
     },
   },
-  plugins: [
-    polar({
-      client: polarClient,
-      createCustomerOnSignUp: true,
-      enableCustomerPortal: true,
-      use: [
-        checkout({
-          products: [
-            {
-              productId: "your-product-id",
-              slug: "pro",
-            },
-          ],
-          successUrl: env.POLAR_SUCCESS_URL,
-          authenticatedUsersOnly: true,
-        }),
-        portal(),
-      ],
-    }),
-  ],
+  // plugins: [
+  //   polar({
+  //     client: polarClient,
+  //     createCustomerOnSignUp: true,
+  //     enableCustomerPortal: true,
+  //     use: [
+  //       checkout({
+  //         products: [
+  //           {
+  //             productId: "your-product-id",
+  //             slug: "pro",
+  //           },
+  //         ],
+  //         successUrl: env.POLAR_SUCCESS_URL,
+  //         authenticatedUsersOnly: true,
+  //       }),
+  //       portal(),
+  //     ],
+  //   }),
+  // ],
 });
